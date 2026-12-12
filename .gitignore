@@ -1,0 +1,16 @@
+# 빌드 결과
+bench
+*.o
+*.out
+*.exe
+
+# 생성 데이터 (tools/gen_signal.py 로 다시 만들 수 있음)
+data/*.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
